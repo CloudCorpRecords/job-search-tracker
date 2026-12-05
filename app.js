@@ -49,7 +49,7 @@
     const res = await fetch(url + bust + "_=" + Date.now(), { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
-    return Array.isArray(data) ? data : data.rows || [];
+    return Array.isArray(data) ? data : data.rows || data.entries || [];
   }
 
   // ---------- data loading ----------
@@ -77,6 +77,7 @@
 
   const state = {
     view: "jobs",
+    interviewsEver: [],
     jobs: { rows: [], q: "", status: "", extra: "", sort: { key: "date", dir: -1 }, page: 0 },
     prs: { rows: [], q: "", status: "", extra: "", sort: { key: "date", dir: -1 }, page: 0 },
   };
@@ -137,14 +138,34 @@
     const days = new Set(rows.map((r) => r.date).filter(Boolean)).size;
     const companies = new Set(rows.map((r) => r.company.toLowerCase())).size;
     const good = st(/interview|offer|screen/i);
+    // "Ever" total comes from data/interviews-ever.json, a durable list that
+    // keeps a company counted after its current status moves to Rejected or
+    // Closed. The status column alone would undercount interviews.
+    const ever = state.interviewsEver.length;
     $("#jobs-kpis").innerHTML = [
       kpi("Applications out", fmt(out), "submitted or sent"),
       kpi("Companies", fmt(companies), "unique"),
       kpi("Rows logged", fmt(rows.length), `across ${days} days`),
       kpi("Avg per day", days ? fmt(Math.round(out / days)) : "–", "applications out"),
       kpi("Rejections", fmt(rej), out ? `${((rej / out) * 100).toFixed(1)}% of sent` : ""),
-      good ? kpi("Interviews", fmt(good), "screens & offers") : kpi("Needs action", fmt(action), "blocked or in progress"),
+      ever ? kpi("Reached interview / assessment stage", fmt(ever), "ever — incl. companies later rejected") : (good ? kpi("Interviews", fmt(good), "screens & offers") : kpi("Needs action", fmt(action), "blocked or in progress")),
     ].join("");
+  }
+
+  function renderInterviewsEver() {
+    const el = $("#jobs-ever-list");
+    if (!el) return;
+    const list = state.interviewsEver;
+    const note = $("#jobs-ever-note");
+    if (note) note.textContent = list.length ? `${fmt(list.length)} companies ever — current status alone undercounts this` : "";
+    if (!list.length) { el.innerHTML = `<div class="empty">No interview-stage companies recorded yet.</div>`; return; }
+    el.innerHTML = `<div class="ever-list">${list.map((e) => `
+      <div class="ever-row">
+        <span class="ever-company">${esc(e.company)}</span>
+        <span class="ever-role">${esc(e.role || "")}</span>
+        <span class="chip ${tone(e.furthestStage || "")}">${esc(e.furthestStage || "")}</span>
+        <span class="ever-outcome">${esc(e.outcome || "")}</span>
+      </div>`).join("")}</div>`;
   }
 
   function renderPrsKpis(rows) {
@@ -342,7 +363,7 @@
     const j = state.jobs, p = state.prs;
     $("#jobs-count").textContent = fmt(j.rows.length);
     $("#prs-count").textContent = fmt(p.rows.length);
-    renderJobsKpis(j.rows); renderActivity(j.rows); renderSide("jobs");
+    renderJobsKpis(j.rows); renderActivity(j.rows); renderSide("jobs"); renderInterviewsEver();
     renderPills($("#jobs-top"), countBy(j.rows, "company").slice(0, 24), "jobs");
     fillSelect($("#jobs-status-filter"), countBy(j.rows, "status"), j.status);
     fillSelect($("#jobs-channel-filter"), countBy(j.rows, "channel"), j.extra);
@@ -357,15 +378,19 @@
   async function load() {
     $("#refresh").disabled = true;
     const params = new URLSearchParams(location.search);
-    const [jobs, prs] = await Promise.allSettled([
+    const [jobs, prs, ever] = await Promise.allSettled([
       fetchCsv([params.get("jobs"), sourceUrl(cfg.jobsCsv, cfg.jobsSheetId), "data/jobs.csv"]),
       fetchJson("data/prs.json"),
+      fetchJson("data/interviews-ever.json"),
     ]);
     const errs = [];
     state.jobs.err = jobs.status === "rejected";
     state.prs.err = prs.status === "rejected";
     if (!state.jobs.err) state.jobs.rows = mapJobs(jobs.value); else errs.push("the job tracker sheet");
     if (!state.prs.err) state.prs.rows = mapPrs(prs.value); else errs.push("the PR data file");
+    // The ever-list is best-effort: if it fails to load, the KPI falls back to
+    // the current-status count rather than breaking the page.
+    if (ever.status === "fulfilled") state.interviewsEver = ever.value;
     renderAll();
     const ok = errs.length < 2;
     $("#pulse").classList.toggle("live", ok);

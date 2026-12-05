@@ -112,6 +112,14 @@ h2 { font-size: 15px; margin: 0; font-weight: 600; }
 .hbar-fill { height: 100%; background: var(--bar); border-radius: 0 4px 4px 0; min-width: 2px; }
 .hbar-val { font-size: 13px; font-variant-numeric: tabular-nums; text-align: right; color: var(--text); }
 
+.ever-list { display: flex; flex-direction: column; }
+.ever-row { display: grid; grid-template-columns: minmax(120px, 180px) minmax(160px, 1.2fr) auto 1.6fr; gap: 10px; align-items: center; padding: 8px 6px; border-bottom: 1px solid var(--border); }
+.ever-row:last-child { border-bottom: 0; }
+.ever-company { font-weight: 600; }
+.ever-role { color: var(--text-2); font-size: 13px; }
+.ever-outcome { color: var(--muted); font-size: 13px; }
+@media (max-width: 700px) { .ever-row { grid-template-columns: 1fr auto; } .ever-role, .ever-outcome { grid-column: 1 / -1; } }
+
 .pills { display: flex; flex-wrap: wrap; gap: 8px; }
 .pill { border: 1px solid var(--border); background: var(--surface-2); color: var(--text); border-radius: 99px; padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; }
 .pill b { color: var(--text-2); font-weight: 600; margin-left: 4px; }

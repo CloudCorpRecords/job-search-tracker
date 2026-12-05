@@ -1,0 +1,83 @@
+{
+  "entries": [
+    {
+      "company": "LocalStack",
+      "currentStatus": "Interview",
+      "furthestStage": "Interview",
+      "outcome": "Intro interview Nov 16, 2026 — awaiting their next move",
+      "role": "Senior Developer Relations Engineer"
+    },
+    {
+      "company": "Snowflake",
+      "currentStatus": "Interview",
+      "furthestStage": "Interview",
+      "outcome": "Chakra voice interview invited Nov 6, 2026",
+      "role": "GenSWE (Menlo Park/Bellevue) - Chakra voice interview"
+    },
+    {
+      "company": "Render AI",
+      "currentStatus": "Interview",
+      "furthestStage": "Interview",
+      "outcome": "Founder meeting Nov 30, 2026 — decision expected ~Dec 17, 2026",
+      "role": "Founding Engineer"
+    },
+    {
+      "company": "Intellezy",
+      "currentStatus": "Interview",
+      "furthestStage": "Interview",
+      "outcome": "Intro call Nov 19, 2026 — awaiting their next move",
+      "role": "Introductory Call"
+    },
+    {
+      "company": "Adyen",
+      "currentStatus": "Rejected",
+      "furthestStage": "Interview — hiring manager round",
+      "outcome": "Recruiter screen Oct 20, 2026 and hiring manager round Oct 27, 2026 — rejected Nov 2, 2026",
+      "role": "Developer Relations Engineer"
+    },
+    {
+      "company": "HackerRank",
+      "currentStatus": "Rejected",
+      "furthestStage": "Interview — recruiter screen",
+      "outcome": "Screen Oct 23, 2026 — rejected the same day",
+      "role": "Forward Deployed Engineer"
+    },
+    {
+      "company": "Okta",
+      "currentStatus": "Rejected",
+      "furthestStage": "Interview",
+      "outcome": "Interviews Oct 27–29, 2026 — rejected Nov 2, 2026",
+      "role": "Senior Software Engineer, Applied AI"
+    },
+    {
+      "company": "Museum of Illusions",
+      "currentStatus": "Offer accepted",
+      "furthestStage": "Offer",
+      "outcome": "Offer accepted — started Nov 9, 2026",
+      "role": "Illusion Expert"
+    },
+    {
+      "company": "Composio",
+      "currentStatus": "Assessment",
+      "furthestStage": "Assessment",
+      "outcome": "Litmus assessment invited Nov 5, 2026",
+      "role": "Solutions Architect"
+    },
+    {
+      "company": "Roblox",
+      "currentStatus": "Closed",
+      "furthestStage": "Assessment",
+      "outcome": "Assessments invited — window closed",
+      "role": "Early Career application (assessments)"
+    },
+    {
+      "company": "Oracle",
+      "currentStatus": "Under Consideration",
+      "furthestStage": "Under Consideration — recruiter engaged, pre-interview",
+      "outcome": "Recruiter engaged Nov 2026 — under consideration, no formal interview yet",
+      "role": "Senior AI Agent Engineer"
+    }
+  ],
+  "note": "Tech-track companies that ever reached interview or assessment stage, regardless of their current status in jobs.csv. A company is never removed from this list when its status later changes to Rejected or Closed. To add a future company, append one entry here (company, role, furthestStage, outcome, currentStatus) — or run tools/build-jobs-data.py, which auto-adds any jobs.csv row whose Status is Interview, Assessment, Under Consideration or Offer accepted that is not already listed, and never removes entries. Hourly/gig companies do not belong in this list; they live in the separate hourly tracker.",
+  "updated": "2026-12-05"
+}
