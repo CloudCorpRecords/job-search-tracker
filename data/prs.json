@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T22:35:31.071464+00:00",
+ "generatedAt": "2026-12-07T04:42:41.417398+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -6554,6 +6554,29 @@
    "prState": "open",
    "prDate": null,
    "prLabel": "PR #3276 open",
+   "stage": "PR open",
+   "error": ""
+  },
+  {
+   "date": "2026-12-06",
+   "repo": "Avenx-JS/avenx-js",
+   "issue": "2213",
+   "title": "Docs: ten of the twenty `avenx-core/testing` exports are documented nowhere",
+   "issueUrl": "https://github.com/Avenx-JS/avenx-js/issues/2213",
+   "type": "",
+   "labels": "",
+   "trackerStatus": "PR OPEN",
+   "branch": "",
+   "files": "",
+   "notes": "",
+   "issueState": "open",
+   "issueClosedAt": null,
+   "status": "Open",
+   "prNumber": 2276,
+   "prUrl": "https://github.com/Avenx-JS/avenx-js/pull/2276",
+   "prState": "open",
+   "prDate": null,
+   "prLabel": "PR #2276 open",
    "stage": "PR open",
    "error": ""
   }
