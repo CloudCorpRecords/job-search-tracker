@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T04:42:41.417398+00:00",
+ "generatedAt": "2026-12-07T06:35:18.967149+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -6577,6 +6577,29 @@
    "prState": "open",
    "prDate": null,
    "prLabel": "PR #2276 open",
+   "stage": "PR open",
+   "error": ""
+  },
+  {
+   "date": "2026-12-07",
+   "repo": "LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator",
+   "issue": "607",
+   "title": "Document custom animation frames more clearly",
+   "issueUrl": "https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator/issues/607",
+   "type": "",
+   "labels": "",
+   "trackerStatus": "PR OPEN",
+   "branch": "",
+   "files": "",
+   "notes": "",
+   "issueState": "open",
+   "issueClosedAt": null,
+   "status": "Open",
+   "prNumber": 614,
+   "prUrl": "https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator/pull/614",
+   "prState": "open",
+   "prDate": null,
+   "prLabel": "PR #614 open",
    "stage": "PR open",
    "error": ""
   }
