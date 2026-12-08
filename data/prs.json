@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T20:35:23.997688+00:00",
+ "generatedAt": "2026-12-08T14:35:21.355758+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -1574,19 +1574,19 @@
    "issueUrl": "https://github.com/n8n-io/n8n/issues/41216",
    "type": "bug",
    "labels": "status:in-linear | https://github.com/n8n-io/n8n/pull/41235",
-   "trackerStatus": "PR OPEN",
+   "trackerStatus": "CLOSED 2026-12-08 unmerged",
    "branch": "CloudCorpRecords/n8n / fix/ollama-agent-provider-41216",
    "files": "7",
    "notes": "Claimed 2026-10-15 (comment verified). Root cause: AGENT_MODEL_PROVIDERS allowlist in @n8n/api-types never included ollama. Fix: allowlist + credential map, frontend display name, new ai-utilities discovery provider (GET /api/tags), CLI credential mapping + endpoint-only policy, 3 discovery tests. Discovery fn executed against stub fetch; package suites not run locally (pnpm monorepo install impractical), CI runs them. CLA SIGNED 2026-10-15 via n8n own CLA bot web page (GitHub OAuth; the plain signature comment alone does not satisfy it); CLA Check green, cla-signed label applied. Sibling issue #41215 closed as duplicate of #40803, not built.",
-   "issueState": "open",
-   "issueClosedAt": null,
-   "status": "Open",
+   "issueState": "closed",
+   "issueClosedAt": "2026-12-08",
+   "status": "Closed 2026-12-08",
    "prNumber": 41235,
    "prUrl": "https://github.com/n8n-io/n8n/pull/41235",
-   "prState": "open",
-   "prDate": null,
-   "prLabel": "PR #41235 open",
-   "stage": "PR open",
+   "prState": "closed",
+   "prDate": "2026-12-08",
+   "prLabel": "PR #41235 closed unmerged 2026-12-08",
+   "stage": "PR closed unmerged",
    "error": ""
   },
   {
