@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T20:41:30.800968+00:00",
+ "generatedAt": "2026-12-10T06:34:36.647965+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -6600,6 +6600,29 @@
    "prState": "open",
    "prDate": null,
    "prLabel": "PR #614 open",
+   "stage": "PR open",
+   "error": ""
+  },
+  {
+   "date": "2026-12-10",
+   "repo": "warpstreamlabs/bento",
+   "issue": "353",
+   "title": "Contains seems to return true even if the field isn't set",
+   "issueUrl": "https://github.com/warpstreamlabs/bento/issues/353",
+   "type": "",
+   "labels": "",
+   "trackerStatus": "PR OPEN",
+   "branch": "",
+   "files": "",
+   "notes": "",
+   "issueState": "open",
+   "issueClosedAt": null,
+   "status": "Open",
+   "prNumber": 1216,
+   "prUrl": "https://github.com/warpstreamlabs/bento/pull/1216",
+   "prState": "open",
+   "prDate": null,
+   "prLabel": "PR #1216 open",
    "stage": "PR open",
    "error": ""
   }
