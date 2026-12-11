@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T08:31:50.565774+00:00",
+ "generatedAt": "2026-12-11T12:33:09.628679+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -5576,7 +5576,7 @@
    "issueUrl": "https://github.com/storytold/soundcraft/issues/1264",
    "type": "",
    "labels": "",
-   "trackerStatus": "PR OPEN",
+   "trackerStatus": "CLOSED 2026-12-11 unmerged",
    "branch": "",
    "files": "",
    "notes": "",
@@ -5585,10 +5585,10 @@
    "status": "Open",
    "prNumber": 1369,
    "prUrl": "https://github.com/storytold/soundcraft/pull/1369",
-   "prState": "open",
-   "prDate": null,
-   "prLabel": "PR #1369 open",
-   "stage": "PR open",
+   "prState": "closed",
+   "prDate": "2026-12-11",
+   "prLabel": "PR #1369 closed unmerged 2026-12-11",
+   "stage": "PR closed unmerged",
    "error": ""
   },
   {
