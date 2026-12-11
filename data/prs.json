@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T12:33:09.628679+00:00",
+ "generatedAt": "2026-12-11T16:33:50.581508+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -3385,7 +3385,7 @@
   },
   {
    "date": "2026-10-13",
-   "repo": "contextforge-org/contextforge-web-ui",
+   "repo": "IBM/contextforge-web-ui",
    "issue": "7007",
    "title": "[UI-REWRITE]: Hand-rolled label/error markup instead of the shared Field component",
    "issueUrl": "https://github.com/IBM/mcp-context-forge/issues/7007",
@@ -3399,7 +3399,7 @@
    "issueClosedAt": "2026-10-15",
    "status": "Closed 2026-10-15",
    "prNumber": 191,
-   "prUrl": "https://github.com/contextforge-org/contextforge-web-ui/pull/191",
+   "prUrl": "https://github.com/IBM/contextforge-web-ui/pull/191",
    "prState": "merged",
    "prDate": "2026-10-15",
    "prLabel": "PR #191 merged 2026-10-15",
@@ -3408,7 +3408,7 @@
   },
   {
    "date": "2026-10-08",
-   "repo": "contextforge-org/contextforge-web-ui",
+   "repo": "IBM/contextforge-web-ui",
    "issue": "7007",
    "title": "[UI-REWRITE]: Hand-rolled label/error markup instead of the shared Field component",
    "issueUrl": "https://github.com/IBM/mcp-context-forge/issues/7007",
@@ -3422,7 +3422,7 @@
    "issueClosedAt": "2026-10-15",
    "status": "Closed 2026-10-15",
    "prNumber": 181,
-   "prUrl": "https://github.com/contextforge-org/contextforge-web-ui/pull/181",
+   "prUrl": "https://github.com/IBM/contextforge-web-ui/pull/181",
    "prState": "merged",
    "prDate": "2026-10-12",
    "prLabel": "PR #181 merged 2026-10-12",
@@ -3431,7 +3431,7 @@
   },
   {
    "date": "2026-10-08",
-   "repo": "contextforge-org/contextforge-web-ui",
+   "repo": "IBM/contextforge-web-ui",
    "issue": "7007",
    "title": "[UI-REWRITE]: Hand-rolled label/error markup instead of the shared Field component",
    "issueUrl": "https://github.com/IBM/mcp-context-forge/issues/7007",
@@ -3445,7 +3445,7 @@
    "issueClosedAt": "2026-10-15",
    "status": "Closed 2026-10-15",
    "prNumber": 180,
-   "prUrl": "https://github.com/contextforge-org/contextforge-web-ui/pull/180",
+   "prUrl": "https://github.com/IBM/contextforge-web-ui/pull/180",
    "prState": "merged",
    "prDate": "2026-10-15",
    "prLabel": "PR #180 merged 2026-10-15",
@@ -3500,10 +3500,10 @@
   },
   {
    "date": "2026-10-19",
-   "repo": "contextforge-org/contextforge-web-ui",
+   "repo": "IBM/contextforge-web-ui",
    "issue": "120",
    "title": "CF icon flickers on MCP Servers page during activate/deactivate/refresh",
-   "issueUrl": "https://github.com/contextforge-org/contextforge-web-ui/issues/120",
+   "issueUrl": "https://github.com/IBM/contextforge-web-ui/issues/120",
    "type": "Bug fix",
    "labels": "https://github.com/contextforge-org/contextforge-web-ui/pull/194",
    "trackerStatus": "MERGED 2026-10-21",
@@ -3514,7 +3514,7 @@
    "issueClosedAt": "2026-10-21",
    "status": "Closed 2026-10-21",
    "prNumber": 194,
-   "prUrl": "https://github.com/contextforge-org/contextforge-web-ui/pull/194",
+   "prUrl": "https://github.com/IBM/contextforge-web-ui/pull/194",
    "prState": "merged",
    "prDate": "2026-10-21",
    "prLabel": "PR #194 merged 2026-10-21",
