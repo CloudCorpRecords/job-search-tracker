@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T02:30:59.334350+00:00",
+ "generatedAt": "2026-12-13T22:41:26.108657+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -6404,19 +6404,19 @@
    "issueUrl": "https://github.com/jupyterhub/repo2docker/issues/1574",
    "type": "",
    "labels": "",
-   "trackerStatus": "PR OPEN",
+   "trackerStatus": "MERGED 2026-12-13",
    "branch": "",
    "files": "",
    "notes": "",
-   "issueState": "open",
-   "issueClosedAt": null,
-   "status": "Open",
+   "issueState": "closed",
+   "issueClosedAt": "2026-12-13",
+   "status": "Closed 2026-12-13",
    "prNumber": 1585,
    "prUrl": "https://github.com/jupyterhub/repo2docker/pull/1585",
-   "prState": "open",
-   "prDate": null,
-   "prLabel": "PR #1585 open",
-   "stage": "PR open",
+   "prState": "merged",
+   "prDate": "2026-12-13",
+   "prLabel": "PR #1585 merged 2026-12-13",
+   "stage": "Merged",
    "error": ""
   },
   {
