@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T10:31:14.565568+00:00",
+ "generatedAt": "2026-12-14T16:34:47.154782+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -1739,15 +1739,15 @@
    "branch": "",
    "files": "",
    "notes": "Timeline check 2026-10-15 found PR #1987 by KarlFredrikssonEthira (opened 2026-10-15T05:02Z, 22h BEFORE our claim) already fixes this. Comment-only race checks miss cross-referenced PRs. Claim withdrawn with a note.",
-   "issueState": "open",
-   "issueClosedAt": null,
-   "status": "Open",
+   "issueState": "closed",
+   "issueClosedAt": "2026-12-14",
+   "status": "Closed 2026-12-14",
    "prNumber": null,
    "prUrl": "",
    "prState": null,
    "prDate": null,
    "prLabel": "",
-   "stage": "Issue open",
+   "stage": "Issue closed",
    "error": ""
   },
   {
