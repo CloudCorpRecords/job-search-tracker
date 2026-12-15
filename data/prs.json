@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T00:33:57.006880+00:00",
+ "generatedAt": "2026-12-15T02:34:01.388620+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -6715,6 +6715,29 @@
    "prState": "open",
    "prDate": null,
    "prLabel": "PR #1245 open",
+   "stage": "PR open",
+   "error": ""
+  },
+  {
+   "date": "2026-12-15",
+   "repo": "AIStream-Peelout/flow-forecast",
+   "issue": "338",
+   "title": "Get QuantileLoss to work",
+   "issueUrl": "https://github.com/AIStream-Peelout/flow-forecast/issues/338",
+   "type": "",
+   "labels": "",
+   "trackerStatus": "PR OPEN",
+   "branch": "",
+   "files": "",
+   "notes": "",
+   "issueState": "open",
+   "issueClosedAt": null,
+   "status": "Open",
+   "prNumber": 922,
+   "prUrl": "https://github.com/AIStream-Peelout/flow-forecast/pull/922",
+   "prState": "open",
+   "prDate": null,
+   "prLabel": "PR #922 open",
    "stage": "PR open",
    "error": ""
   }
