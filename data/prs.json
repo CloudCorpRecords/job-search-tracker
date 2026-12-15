@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T20:32:13.670344+00:00",
+ "generatedAt": "2026-12-15T23:08:07.062088+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -6496,7 +6496,7 @@
    "issueUrl": "https://github.com/resend/react-email/issues/3949",
    "type": "",
    "labels": "",
-   "trackerStatus": "PR OPEN",
+   "trackerStatus": "CLOSED 2026-12-15 unmerged",
    "branch": "",
    "files": "",
    "notes": "",
@@ -6505,10 +6505,10 @@
    "status": "Open",
    "prNumber": 3960,
    "prUrl": "https://github.com/resend/react-email/pull/3960",
-   "prState": "open",
-   "prDate": null,
-   "prLabel": "PR #3960 open",
-   "stage": "PR open",
+   "prState": "closed",
+   "prDate": "2026-12-15",
+   "prLabel": "PR #3960 closed unmerged 2026-12-15",
+   "stage": "PR closed unmerged",
    "error": ""
   },
   {
@@ -6738,6 +6738,29 @@
    "prState": "open",
    "prDate": null,
    "prLabel": "PR #922 open",
+   "stage": "PR open",
+   "error": ""
+  },
+  {
+   "date": "2026-12-15",
+   "repo": "vuejs/babel-plugin-jsx",
+   "issue": "761",
+   "title": "[BUG] aliased Fragments and KeepAlive's children should not be transformed into slots.",
+   "issueUrl": "https://github.com/vuejs/babel-plugin-jsx/issues/761",
+   "type": "",
+   "labels": "",
+   "trackerStatus": "PR OPEN",
+   "branch": "",
+   "files": "",
+   "notes": "",
+   "issueState": "open",
+   "issueClosedAt": null,
+   "status": "Open",
+   "prNumber": 811,
+   "prUrl": "https://github.com/vuejs/babel-plugin-jsx/pull/811",
+   "prState": "open",
+   "prDate": null,
+   "prLabel": "PR #811 open",
    "stage": "PR open",
    "error": ""
   }
