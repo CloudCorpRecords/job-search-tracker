@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T02:34:01.388620+00:00",
+ "generatedAt": "2026-12-15T10:50:26.518126+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -6657,7 +6657,7 @@
    "issueUrl": "https://github.com/graphology/graphology/issues/544",
    "type": "",
    "labels": "",
-   "trackerStatus": "PR OPEN",
+   "trackerStatus": "CLOSED 2026-12-15 unmerged",
    "branch": "",
    "files": "",
    "notes": "",
@@ -6666,10 +6666,10 @@
    "status": "Open",
    "prNumber": 568,
    "prUrl": "https://github.com/graphology/graphology/pull/568",
-   "prState": "open",
-   "prDate": null,
-   "prLabel": "PR #568 open",
-   "stage": "PR open",
+   "prState": "closed",
+   "prDate": "2026-12-15",
+   "prLabel": "PR #568 closed unmerged 2026-12-15",
+   "stage": "PR closed unmerged",
    "error": ""
   },
   {
