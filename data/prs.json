@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T04:32:21.907115+00:00",
+ "generatedAt": "2026-12-16T08:32:35.030129+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -4794,19 +4794,19 @@
    "issueUrl": "https://github.com/hijohnnylin/neuronpedia/issues/255",
    "type": "",
    "labels": "",
-   "trackerStatus": "PR OPEN",
+   "trackerStatus": "CLOSED 2026-12-16 unmerged",
    "branch": "",
    "files": "",
    "notes": "",
-   "issueState": "open",
-   "issueClosedAt": null,
-   "status": "Open",
+   "issueState": "closed",
+   "issueClosedAt": "2026-12-16",
+   "status": "Closed 2026-12-16",
    "prNumber": 261,
    "prUrl": "https://github.com/hijohnnylin/neuronpedia/pull/261",
-   "prState": "open",
-   "prDate": null,
-   "prLabel": "PR #261 open",
-   "stage": "PR open",
+   "prState": "closed",
+   "prDate": "2026-12-16",
+   "prLabel": "PR #261 closed unmerged 2026-12-16",
+   "stage": "PR closed unmerged",
    "error": ""
   },
   {
