@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T10:31:01.842825+00:00",
+ "generatedAt": "2026-12-16T16:35:43.663842+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -152,15 +152,15 @@
    "branch": "",
    "files": "extensions/workboard/src/store-promote.ts + tests",
    "notes": "Bot verified: promote writes ready without checking origin status. Guard completed cards + regression tests",
-   "issueState": "open",
-   "issueClosedAt": null,
-   "status": "Open",
+   "issueState": "closed",
+   "issueClosedAt": "2026-12-16",
+   "status": "Closed 2026-12-16",
    "prNumber": null,
    "prUrl": "",
    "prState": null,
    "prDate": null,
    "prLabel": "",
-   "stage": "Issue open",
+   "stage": "Issue closed",
    "error": ""
   },
   {
@@ -6841,19 +6841,19 @@
    "issueUrl": "https://github.com/nextcloud/user_oidc/issues/1682",
    "type": "",
    "labels": "",
-   "trackerStatus": "PR OPEN",
+   "trackerStatus": "MERGED 2026-12-16",
    "branch": "",
    "files": "",
    "notes": "",
-   "issueState": "open",
-   "issueClosedAt": null,
-   "status": "Open",
+   "issueState": "closed",
+   "issueClosedAt": "2026-12-16",
+   "status": "Closed 2026-12-16",
    "prNumber": 1683,
    "prUrl": "https://github.com/nextcloud/user_oidc/pull/1683",
-   "prState": "open",
-   "prDate": null,
-   "prLabel": "PR #1683 open",
-   "stage": "PR open",
+   "prState": "merged",
+   "prDate": "2026-12-16",
+   "prLabel": "PR #1683 merged 2026-12-16",
+   "stage": "Merged",
    "error": ""
   }
  ]
