@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T16:35:43.663842+00:00",
+ "generatedAt": "2026-12-18T04:31:36.827377+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -6854,6 +6854,29 @@
    "prDate": "2026-12-16",
    "prLabel": "PR #1683 merged 2026-12-16",
    "stage": "Merged",
+   "error": ""
+  },
+  {
+   "date": "2026-12-17",
+   "repo": "cortensor/community-projects",
+   "issue": "",
+   "title": "[Hackathon #5] feat(apps): add PatchMinion — reproducible GitHub-issue triage agent (v0.1.0, Apache-2.0, openminion 0.1)",
+   "issueUrl": "",
+   "type": "",
+   "labels": "",
+   "trackerStatus": "PR OPEN",
+   "branch": "",
+   "files": "",
+   "notes": "",
+   "issueState": null,
+   "issueClosedAt": null,
+   "status": "PR only",
+   "prNumber": 249,
+   "prUrl": "https://github.com/cortensor/community-projects/pull/249",
+   "prState": "open",
+   "prDate": null,
+   "prLabel": "PR #249 open",
+   "stage": "PR open",
    "error": ""
   }
  ]
