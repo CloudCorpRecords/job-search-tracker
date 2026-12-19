@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T14:31:29.052871+00:00",
+ "generatedAt": "2026-12-19T20:31:26.440667+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -6776,9 +6776,9 @@
    "branch": "",
    "files": "",
    "notes": "",
-   "issueState": "open",
-   "issueClosedAt": null,
-   "status": "Open",
+   "issueState": "closed",
+   "issueClosedAt": "2026-12-19",
+   "status": "Closed 2026-12-19",
    "prNumber": 4363,
    "prUrl": "https://github.com/JSPrismarine/JSPrismarine/pull/4363",
    "prState": "closed",
@@ -6795,19 +6795,19 @@
    "issueUrl": "https://github.com/JSPrismarine/JSPrismarine/issues/4337",
    "type": "",
    "labels": "",
-   "trackerStatus": "PR OPEN",
+   "trackerStatus": "MERGED 2026-12-19",
    "branch": "",
    "files": "",
    "notes": "",
-   "issueState": "open",
-   "issueClosedAt": null,
-   "status": "Open",
+   "issueState": "closed",
+   "issueClosedAt": "2026-12-19",
+   "status": "Closed 2026-12-19",
    "prNumber": 4364,
    "prUrl": "https://github.com/JSPrismarine/JSPrismarine/pull/4364",
-   "prState": "open",
-   "prDate": null,
-   "prLabel": "PR #4364 open",
-   "stage": "PR open",
+   "prState": "merged",
+   "prDate": "2026-12-19",
+   "prLabel": "PR #4364 merged 2026-12-19",
+   "stage": "Merged",
    "error": ""
   },
   {
@@ -6870,14 +6870,14 @@
    "notes": "",
    "issueState": null,
    "issueClosedAt": null,
-   "status": "PR only",
+   "status": "Unknown",
    "prNumber": 249,
    "prUrl": "https://github.com/cortensor/community-projects/pull/249",
-   "prState": "open",
+   "prState": null,
    "prDate": null,
-   "prLabel": "PR #249 open",
-   "stage": "PR open",
-   "error": ""
+   "prLabel": "PR #249",
+   "stage": "Unknown",
+   "error": "pr fetch failed: HTTP Error 404: Not Found"
   }
  ]
 }
