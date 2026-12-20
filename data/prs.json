@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T04:32:25.849785+00:00",
+ "generatedAt": "2026-12-20T06:33:40.161418+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -6870,14 +6870,14 @@
    "notes": "",
    "issueState": null,
    "issueClosedAt": null,
-   "status": "Unknown",
+   "status": "PR only",
    "prNumber": 249,
    "prUrl": "https://github.com/cortensor/community-projects/pull/249",
-   "prState": null,
+   "prState": "open",
    "prDate": null,
-   "prLabel": "PR #249",
-   "stage": "Unknown",
-   "error": "pr fetch failed: HTTP Error 404: Not Found"
+   "prLabel": "PR #249 open",
+   "stage": "PR open",
+   "error": ""
   }
  ]
 }
