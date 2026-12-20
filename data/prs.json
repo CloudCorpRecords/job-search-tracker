@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T20:31:26.440667+00:00",
+ "generatedAt": "2026-12-20T02:32:29.036832+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -2590,15 +2590,15 @@
    "branch": "CloudCorpRecords/actual @ fix/schedule-name-dollar-sign-7358",
    "files": "packages/loot-core/src/server/aql/compiler.ts, packages/loot-core/src/server/aql/compiler.test.ts, packages/desktop-client/src/components/schedules/ScheduleEditModal.tsx, packages/desktop-client/src/components/mobile/schedules/MobileScheduleEditPage.tsx, upcoming-release-notes/7358.md",
    "notes": "claim comment 6239287774; fix built+tested locally, commit 9124744 (branch fix/schedule-name-dollar-sign-7358, base 8d59f30); PR creation blocked by GitHub 403 anti-spam flag - PR title/body queued in handoff",
-   "issueState": "open",
-   "issueClosedAt": null,
-   "status": "Open",
+   "issueState": "closed",
+   "issueClosedAt": "2026-12-19",
+   "status": "Closed 2026-12-19",
    "prNumber": null,
    "prUrl": "",
    "prState": null,
    "prDate": null,
    "prLabel": "",
-   "stage": "Issue open",
+   "stage": "Issue closed",
    "error": ""
   },
   {
