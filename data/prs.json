@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T02:32:46.862333+00:00",
+ "generatedAt": "2026-12-22T13:16:55.258342+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -6500,9 +6500,9 @@
    "branch": "",
    "files": "",
    "notes": "",
-   "issueState": "open",
-   "issueClosedAt": null,
-   "status": "Open",
+   "issueState": "closed",
+   "issueClosedAt": "2026-12-22",
+   "status": "Closed 2026-12-22",
    "prNumber": 3960,
    "prUrl": "https://github.com/resend/react-email/pull/3960",
    "prState": "closed",
