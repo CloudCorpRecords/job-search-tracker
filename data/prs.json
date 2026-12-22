@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T13:16:55.258342+00:00",
+ "generatedAt": "2026-12-22T19:41:03.492360+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -6887,19 +6887,19 @@
    "issueUrl": "https://github.com/JSPrismarine/JSPrismarine/issues/4289",
    "type": "Bug fix",
    "labels": "",
-   "trackerStatus": "PR OPEN",
+   "trackerStatus": "MERGED 2026-12-22",
    "branch": "CloudCorpRecords/JSPrismarine fix/4289-respiration-oxygen-bonus",
    "files": "3",
    "notes": "Fix reads oxygen bonus through the store player equipment helper. Regression test red without fix (297 vs 300), green with it; full file 58/59, the one failure a falls-test timeout proven base-red on unmodified code. Changeset included.",
-   "issueState": "open",
-   "issueClosedAt": null,
-   "status": "Open",
+   "issueState": "closed",
+   "issueClosedAt": "2026-12-22",
+   "status": "Closed 2026-12-22",
    "prNumber": 4384,
    "prUrl": "https://github.com/JSPrismarine/JSPrismarine/pull/4384",
-   "prState": "open",
-   "prDate": null,
-   "prLabel": "PR #4384 open",
-   "stage": "PR open",
+   "prState": "merged",
+   "prDate": "2026-12-22",
+   "prLabel": "PR #4384 merged 2026-12-22",
+   "stage": "Merged",
    "error": ""
   },
   {
