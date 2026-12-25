@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T18:30:46.593106+00:00",
+ "generatedAt": "2026-12-25T20:31:57.400368+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -4840,7 +4840,7 @@
    "issueUrl": "https://github.com/apache/caldera/issues/3424",
    "type": "",
    "labels": "",
-   "trackerStatus": "PR OPEN",
+   "trackerStatus": "CLOSED 2026-12-25 unmerged",
    "branch": "",
    "files": "",
    "notes": "",
@@ -4849,10 +4849,10 @@
    "status": "Closed 2026-11-10",
    "prNumber": 3428,
    "prUrl": "https://github.com/apache/caldera/pull/3428",
-   "prState": "open",
-   "prDate": null,
-   "prLabel": "PR #3428 open",
-   "stage": "PR open",
+   "prState": "closed",
+   "prDate": "2026-12-25",
+   "prLabel": "PR #3428 closed unmerged 2026-12-25",
+   "stage": "PR closed unmerged",
    "error": ""
   },
   {
