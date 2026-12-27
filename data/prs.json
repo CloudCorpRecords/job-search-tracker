@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T20:31:57.400368+00:00",
+ "generatedAt": "2026-12-27T03:05:14.688651+00:00",
  "source": "GitHub API issue and PR objects; row list from the PR tracker sheet (read only)",
  "rows": [
   {
@@ -6634,19 +6634,19 @@
    "issueUrl": "https://github.com/gopherium/gophenberg/issues/558",
    "type": "",
    "labels": "",
-   "trackerStatus": "PR OPEN",
+   "trackerStatus": "MERGED 2026-12-25",
    "branch": "",
    "files": "",
    "notes": "",
-   "issueState": "open",
-   "issueClosedAt": null,
-   "status": "Open",
+   "issueState": "closed",
+   "issueClosedAt": "2026-12-25",
+   "status": "Closed 2026-12-25",
    "prNumber": 799,
    "prUrl": "https://github.com/gopherium/gophenberg/pull/799",
-   "prState": "open",
-   "prDate": null,
-   "prLabel": "PR #799 open",
-   "stage": "PR open",
+   "prState": "merged",
+   "prDate": "2026-12-25",
+   "prLabel": "PR #799 merged 2026-12-25",
+   "stage": "Merged",
    "error": ""
   },
   {
